@@ -1,10 +1,10 @@
 {
-    "version": "1.20.2",
+    "version": "1.20.3",
     "description": "Bettbox - Mihomo (Clash) GUI client",
     "homepage": "https://github.com/appshubcc/Bettbox",
     "license": "GPL-3.0",
-    "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.2/Bettbox-1.20.2-windows-amd64-setup.exe",
-    "hash": "379669ca948ee1018460d9e8a5763dc261333e4e558a6d5cb8fa59cf862ea102",
+    "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-amd64-setup.exe",
+    "hash": "ec4598ec6584397274067cd80966d1cd0c076cc7a85d5d512bb353b628523e2c",
     "innosetup": true,
     "bin": "bettbox.exe",
     "shortcuts": [
