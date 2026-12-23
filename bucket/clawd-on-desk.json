@@ -1,17 +1,17 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "Clawd on Desk - pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents",
     "homepage": "https://github.com/rullerzhou-afk/clawd-on-desk",
     "license": "AGPL-3.0-only",
     "notes": "To keep scoop in charge of updates, disable 'auto update check' in the app's settings (its updater never downloads without your click, but the check bubble is on by default).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-Setup-1.8.0-x64.exe#/dl.7z",
-            "hash": "5bd59a04f763217f053a21bdd33cd181fe1f1d8ca126b3fcaf2bff53ddfeb89b"
+            "url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-Setup-1.8.1-x64.exe#/dl.7z",
+            "hash": "b67a37b2d97677c11c417dd3a2f82c58984ee3a0a339183d58ea6a6711ada4ce"
         },
         "arm64": {
-            "url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-Setup-1.8.0-arm64.exe#/dl.7z",
-            "hash": "95961f7850e2ec91044372b11914af067861076338c5d5291f3bb3602133e3c2"
+            "url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-Setup-1.8.1-arm64.exe#/dl.7z",
+            "hash": "e470bf168915b2cbdf941da552c28dfe7625e83a4e5d5c36414eb21001624548"
         }
     },
     "pre_install": [
